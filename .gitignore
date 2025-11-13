@@ -1,0 +1,57 @@
+*.log
+    /laravel/.DS_Store
+    /laravel.env
+    /laravel.env.backup
+    /laravel.env.production
+    /laravel.phpactor.json
+    /laravel.phpunit.result.cache
+    /laravel/.fleet
+    /laravel/.idea
+    /laravel/.nova
+    /laravel/.phpunit.cache
+    /laravel/.vscode
+    /laravel/.zed
+    /laravel/auth.json
+    /laravel/node_modules
+    /laravel/public/build
+    /laravel/public/hot
+    /laravel/public/storage
+    /laravel/storage/*.key
+    /laravel/storage/pail
+    /laravel/vendor
+    /laravel/Homestead.json
+    /laravel/Homestead.yaml
+    /laravel/Thumbs.db
+
+
+# Frontend React
+    # Logs
+    /frontend/logs
+    *.log
+    npm-debug.log*
+    yarn-debug.log*
+    yarn-error.log*
+    pnpm-debug.log*
+    lerna-debug.log*
+
+    /frontend/node_modules
+    /frontend/dist
+    /frontend/dist-ssr
+    *.local
+
+    # Editor directories and files
+    /frontend/.vscode/*
+    /frontend/!.vscode/extensions.json
+    /frontend/.idea
+    /frontend/.DS_Store
+    *.suo
+    *.ntvs*
+    *.njsproj
+    *.sln
+    *.sw?
+
+# IDE
+/frontend/.idea/
+.vscode/
+*.swp
+*.swo
