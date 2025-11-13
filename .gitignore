@@ -1,57 +1,81 @@
+# ===========================
+# 🌐 GLOBAL (pour tout le repo)
+# ===========================
 *.log
-    /laravel/.DS_Store
-    /laravel.env
-    /laravel.env.backup
-    /laravel.env.production
-    /laravel.phpactor.json
-    /laravel.phpunit.result.cache
-    /laravel/.fleet
-    /laravel/.idea
-    /laravel/.nova
-    /laravel/.phpunit.cache
-    /laravel/.vscode
-    /laravel/.zed
-    /laravel/auth.json
-    /laravel/node_modules
-    /laravel/public/build
-    /laravel/public/hot
-    /laravel/public/storage
-    /laravel/storage/*.key
-    /laravel/storage/pail
-    /laravel/vendor
-    /laravel/Homestead.json
-    /laravel/Homestead.yaml
-    /laravel/Thumbs.db
-
-
-# Frontend React
-    # Logs
-    /frontend/logs
-    *.log
-    npm-debug.log*
-    yarn-debug.log*
-    yarn-error.log*
-    pnpm-debug.log*
-    lerna-debug.log*
-
-    /frontend/node_modules
-    /frontend/dist
-    /frontend/dist-ssr
-    *.local
-
-    # Editor directories and files
-    /frontend/.vscode/*
-    /frontend/!.vscode/extensions.json
-    /frontend/.idea
-    /frontend/.DS_Store
-    *.suo
-    *.ntvs*
-    *.njsproj
-    *.sln
-    *.sw?
-
-# IDE
-/frontend/.idea/
-.vscode/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 *.swp
 *.swo
+
+# VSCode / IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.fleet/
+.zed/
+
+# ===========================
+# 🧱 LARAVEL BACKEND
+# ===========================
+/laravel/.env
+/laravel/.env.backup
+/laravel/.env.production
+/laravel/.phpactor.json
+/laravel/.phpunit.result.cache
+/laravel/.phpunit.cache
+/laravel/auth.json
+/laravel/vendor/
+/laravel/node_modules/
+/laravel/storage/*.key
+/laravel/storage/pail/
+/laravel/public/build/
+/laravel/public/hot/
+/laravel/public/storage/
+/laravel/Homestead.json
+/laravel/Homestead.yaml
+
+# Cache & runtime
+/laravel/bootstrap/cache/*.php
+/laravel/storage/logs/*.log
+
+# IDE / OS
+/laravel/.idea/
+/laravel/.DS_Store
+/laravel/Thumbs.db
+
+# ===========================
+# ⚛️ REACT FRONTEND
+# ===========================
+/frontend/node_modules/
+/frontend/dist/
+/frontend/dist-ssr/
+/frontend/*.local
+/frontend/logs/
+/frontend/*.log
+
+# Logs & temp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# IDE / OS
+/frontend/.vscode/*
+!/frontend/.vscode/extensions.json
+/frontend/.idea/
+/frontend/.DS_Store
+
+# ===========================
+# 🧪 ENV FILES & SENSITIVE DATA
+# ===========================
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
